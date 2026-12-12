@@ -9,7 +9,7 @@ A ROS 2 autonomous navigation project where a **TurtleBot3 Burger** robot search
 
 ![Robot reaching the red ball](media/gazebo_world.png)
 
-https://github.com/GauthamCodes/red_ball_nav/blob/main/media/demo.webm
+▶ [Watch the demo video](media/demo.webm) (54 MB WebM)
 
 ---
 
@@ -185,3 +185,9 @@ ros2 launch red_ball_nav node_only.launch.py stop_distance:=0.05 rotate_speed:=0
 | Camera topic not publishing | Check SDF camera plugin is correctly added to model |
 | Robot rotates forever | Ball may be behind a pillar — respawn at different coordinates |
 | Invalid XML on spawn | Run `xmllint --noout` on the burger model.sdf and fix errors |
+
+---
+
+## License
+
+MIT. See [LICENSE](LICENSE).
